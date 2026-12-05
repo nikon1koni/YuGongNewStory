@@ -119,9 +119,12 @@ YuGongNewStory/
 ├── README.md
 ├── LICENSE                        # GPL-3.0
 ├── .gitignore / .gitattributes
-├── file/                          # 设计文档、团队文档、宣传海报
+├── file/                          # 设计文档（PDF 可在线预览 + 可编辑原稿）、宣传海报
+│   ├── Game-design-document.pdf
 │   ├── Game-design-document.docx
+│   ├── Game-project-summary-document.pdf
 │   ├── Game-project-summary-document.docx
+│   ├── Teamwork-document.pdf
 │   ├── Teamwork-document.xlsx
 │   └── promotional-poster.jpg
 └── 愚公新传：移山志/               # Unity 工程根目录
@@ -168,11 +171,11 @@ start  →  Level1（点击生产、攒资源）
 
 ## 📂 项目文档
 
-| 文档 | 内容 |
-|---|---|
-| 📝 [Teamwork-document.xlsx](file/Teamwork-document.xlsx) | 开发计划与任务拆分 |
-| 🎮 [Game-design-document.docx](file/Game-design-document.docx) | 游戏设计文档（玩法 / 数值 / 关卡） |
-| 📊 [Game-project-summary-document.docx](file/Game-project-summary-document.docx) | 项目总结报告 |
+| 文档 | 内容 | 可编辑版 |
+|---|---|---|
+| 📄 [团队协作文档](file/Teamwork-document.pdf) | 开发计划、30 项任务拆分、里程碑、分工与风险 | [.xlsx](file/Teamwork-document.xlsx) |
+| 📄 [游戏设计文档](file/Game-design-document.pdf) | 玩法循环、资源经济、建筑、破山、关卡、剧情与 UI 设计 | [.docx](file/Game-design-document.docx) |
+| 📄 [项目总结报告](file/Game-project-summary-document.pdf) | 完成度、技术总结、数据统计与团队复盘 | [.docx](file/Game-project-summary-document.docx) |
 
 ## 👥 开发团队与分工
 
