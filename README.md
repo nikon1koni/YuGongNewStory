@@ -180,9 +180,9 @@ start  →  Level1（点击生产、攒资源）
 ## 👥 开发团队与分工
 
 - **方炜杰**（组长 / 策划 / 程序）
-  项目统筹与排期、玩法与数值设计、数据层与系统功能：`GameDataManager` 单例、`StringBigInt` 大数、CSV 对话系统、`PlayerPrefs` 存档
+  项目统筹与排期、玩法与数值设计、数据层与系统功能：`GameDataManager` 单例、`StringBigInt` 大数、`PlayerPrefs` 存档
 - **何俊豪**（主程序）
-  工程架构、核心模块开发与系统功能实现
+  工程架构、核心模块开发与系统功能实现、CSV 对话系统、`StringBigInt` 大数
 - **李晓波、张尧钦**（程序）
   UI 交互开发、场景逻辑实现
 - **姚俨逵、陈骏**（美术）
