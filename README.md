@@ -119,13 +119,11 @@ YuGongNewStory/
 ├── README.md
 ├── LICENSE                        # GPL-3.0
 ├── .gitignore / .gitattributes
-├── file/                          # 设计文档（PDF 可在线预览 + 可编辑原稿）、宣传海报
-│   ├── Game-design-document.pdf
-│   ├── Game-design-document.docx
-│   ├── Game-project-summary-document.pdf
-│   ├── Game-project-summary-document.docx
-│   ├── Teamwork-document.pdf
-│   ├── Teamwork-document.xlsx
+├── docs/                          # 文档（Markdown，GitHub 内直接阅读）
+│   ├── game-design.md             # 游戏设计文档
+│   ├── teamwork.md                # 团队协作文档
+│   └── project-summary.md         # 项目总结报告
+├── file/                          # 宣传海报
 │   └── promotional-poster.jpg
 └── 愚公新传：移山志/               # Unity 工程根目录
     ├── Assets/
@@ -171,11 +169,13 @@ start  →  Level1（点击生产、攒资源）
 
 ## 📂 项目文档
 
-| 文档 | 内容 | 可编辑版 |
-|---|---|---|
-| 📄 [团队协作文档](file/Teamwork-document.pdf) | 开发计划、30 项任务拆分、里程碑、分工与风险 | [.xlsx](file/Teamwork-document.xlsx) |
-| 📄 [游戏设计文档](file/Game-design-document.pdf) | 玩法循环、资源经济、建筑、破山、关卡、剧情与 UI 设计 | [.docx](file/Game-design-document.docx) |
-| 📄 [项目总结报告](file/Game-project-summary-document.pdf) | 完成度、技术总结、数据统计与团队复盘 | [.docx](file/Game-project-summary-document.docx) |
+三份文档都是 Markdown，在 GitHub 里点开直接阅读，不需要下载。
+
+| 文档 | 内容 |
+| --- | --- |
+| [📄 游戏设计文档](docs/game-design.md) | 玩法循环、资源经济、建筑、破山、关卡、剧情与 UI 设计（11 章） |
+| [📄 团队协作文档](docs/teamwork.md) | 30 项任务拆分、5 个里程碑、分工表、风险对策 |
+| [📄 项目总结报告](docs/project-summary.md) | 完成度盘点、技术实现总结、数据统计、团队复盘 |
 
 ## 👥 开发团队与分工
 
@@ -188,7 +188,7 @@ start  →  Level1（点击生产、攒资源）
 - **姚俨逵、陈骏**（美术）
   游戏场景、角色、UI 及宣传海报绘制
 
-> 开发流程：构思 → 原型 → 功能制作 → 测试 → 打包，任务拆分与排期见 [Teamwork-document.xlsx](file/Teamwork-document.xlsx)。
+> 开发流程：构思 → 原型 → 功能制作 → 测试 → 打包，任务拆分与排期见 [团队协作文档](docs/teamwork.md)。
 
 ## 🚀 环境与运行
 
