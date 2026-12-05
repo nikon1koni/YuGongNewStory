@@ -32,6 +32,44 @@
 - **核心主题**：以现代视角诠释"愚公移山"的坚持与传承精神
 - **目标玩家**：喜欢轻松养成、策略规划、国风题材的休闲玩家
 
+---
+
+## 🎬 游戏演示
+
+下面五段是实机录屏，按一次完整流程的顺序排列。
+
+**① 开始界面 → 进入游戏**
+
+<p align="center">
+  <img src="images/01-start.gif" width="640" alt="开始界面到进入游戏">
+</p>
+
+**② 点击村落，生产力滚动增长**
+
+<p align="center">
+  <img src="images/02-collect.gif" width="640" alt="点击采集资源">
+</p>
+
+**③ 攒够生产力，第一次挺进关卡**
+
+<p align="center">
+  <img src="images/03-level.gif" width="640" alt="进入关卡">
+</p>
+
+**④ 开凿第一座山：工具换耐久，血条掉一格**
+
+<p align="center">
+  <img src="images/04-chop.gif" width="640" alt="开凿第一座山">
+</p>
+
+**⑤ 第五座山塌陷，走向结局**
+
+<p align="center">
+  <img src="images/05-ending.gif" width="640" alt="最后一座山与结局">
+</p>
+
+---
+
 ## ✨ 游戏特色
 
 - **三个资源，一条循环**：生产力 → 工具 → 破解山体，人口再把生产力滚起来，形成"点击—生产—升级—破山"的闭环
@@ -118,6 +156,7 @@ YuGongNewStory/
 ├── README.md
 ├── LICENSE                        # GPL-3.0
 ├── .gitignore / .gitattributes
+├── images/                        # 演示动图（README 引用）
 ├── docs/                          # 文档（Markdown，GitHub 内直接阅读）
 │   ├── game-design.md             # 游戏设计文档
 │   ├── teamwork.md                # 团队协作文档
@@ -178,10 +217,10 @@ start  →  Level1（点击生产、攒资源）
 
 ## 👥 开发团队与分工
 
-- **方炜杰**（策划 / 程序）
-  项目统筹与排期、玩法与数值设计、数据层与系统功能：`GameDataManager` 单例、`StringBigInt` 大数、`PlayerPrefs` 存档
+- **方炜杰**（组长 / 策划 / 程序）
+  项目统筹与排期、玩法与数值设计、数据层与系统功能：`GameDataManager` 单例、`StringBigInt` 大数、CSV 对话系统、`PlayerPrefs` 存档
 - **何俊豪**（主程序）
-  工程架构、核心模块开发与系统功能实现、CSV 对话系统、`StringBigInt` 大数
+  工程架构、核心模块开发与系统功能实现、场景流程与关卡串联
 - **李晓波、张尧钦**（程序）
   UI 交互开发、场景逻辑实现
 - **姚俨逵、陈骏**（美术）
